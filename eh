@@ -134,7 +134,7 @@ Step 1: Install and open WireShark .
 Step 2: Go to Capture tab and select Interface option.
 Step 3: In Capture interface, Select Local Area Connection (wifi) Connection click on start.
 Step 4: The source, Destination and protocols of the packets in the LAN network are displayed.
-Step 5: Open a website in a new window and enter the user id and password. Register if needed.
+Step 5: Open a website in a new window and enter the user id and password (http://testphp.vulnweb.com/login.php). Register if needed.
 Step 6: Enter the credentials and then sign in.
 Step 7: The wireshark tool will keep recording the packets.
 Step 8: Select filter as http to make the search easier and click on apply.
