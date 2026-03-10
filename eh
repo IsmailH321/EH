@@ -132,7 +132,7 @@ Step 6 : open windows cmd and type: nmap -sX-T4 scanme.nmap.org
 
 Step 1: Install and open WireShark .
 Step 2: Go to Capture tab and select Interface option.
-Step 3: In Capture interface, Select Local Area Connection and click on start.
+Step 3: In Capture interface, Select Local Area Connection (wifi) Connection click on start.
 Step 4: The source, Destination and protocols of the packets in the LAN network are displayed.
 Step 5: Open a website in a new window and enter the user id and password. Register if needed.
 Step 6: Enter the credentials and then sign in.
